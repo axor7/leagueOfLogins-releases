@@ -1,13 +1,13 @@
 {
   "format": 1,
-  "updatedAt": "2026-12-05T14:56:54+00:00",
+  "updatedAt": "2026-12-05T17:41:59+00:00",
   "targetPhase": "9",
   "done": 55,
   "total": 56,
   "current": {
     "phase": "9",
     "name": "Inventar-Ansicht und Suche",
-    "step": "Umsetzung, 38 von 41 Plänen fertig"
+    "step": "Umsetzung, 39 von 41 Plänen fertig"
   },
   "phases": [
     {
